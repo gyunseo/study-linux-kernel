@@ -1,0 +1,23 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "Linux 4.6.7 ARM64 / QEMU",
+      "type": "gdb",
+      "request": "attach",
+      "executable": "${workspaceFolder}/vmlinux",
+      "target": "127.0.0.1:1234",
+      "remote": true,
+      "stopAtConnect": true,
+      "printCalls": true,
+      "showDevDebugOutput": true,
+      "gdbpath": "/usr/bin/gdb-multiarch",
+      "debugger_args": [
+        "-iex",
+        "add-auto-load-safe-path ${workspaceFolder}/scripts/gdb/vmlinux-gdb.py"
+      ],
+      "cwd": "${workspaceFolder}",
+      "valuesFormatting": "disabled"
+    }
+  ]
+}
