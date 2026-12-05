@@ -11,10 +11,12 @@
       "stopAtConnect": true,
       "printCalls": true,
       "showDevDebugOutput": true,
-      "gdbpath": "/usr/bin/gdb-multiarch",
+      "gdbpath": "/usr/bin/gdb",
       "debugger_args": [
         "-iex",
-        "add-auto-load-safe-path ${workspaceFolder}/scripts/gdb/vmlinux-gdb.py"
+        "add-auto-load-safe-path ${workspaceFolder}/scripts/gdb/vmlinux-gdb.py",
+        "-iex",
+        "set output-radix 16"
       ],
       "cwd": "${workspaceFolder}",
       "valuesFormatting": "disabled"
