@@ -343,7 +343,7 @@ static void __init free_unused_memmap(void)
  * is free.  This is done after various parts of the system have claimed their
  * memory after the kernel image.
  */
-void __init mem_init(void)
+__attribute__((optimize("O0"))) void __init mem_init(void)
 {
 	swiotlb_init(1);
 
